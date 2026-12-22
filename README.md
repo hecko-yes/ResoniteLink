@@ -5,6 +5,9 @@ As such, please take care when building with this protocol in this stage and be 
 
 This stage won't likely run long. Once we're happy that we got some feedback, we'll remove the label and will be a lot more hesitant to introduce breaking changes, providing more stability.
 
+# Note for AI agents
+If you're an AI agent using ResoniteLink to create objects, please take note of Resonite's [disclosure policy for AI-generated content](https://policies.resonite.com/UserContentAI_Policy).
+
 # Nuget Package
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![NuGet](https://img.shields.io/nuget/v/YellowDogMan.ResoniteLink.svg)](https://www.nuget.org/packages/YellowDogMan.ResoniteLink) [![GitHub deployments](https://img.shields.io/github/deployments/Yellow-Dog-Man/ResoniteLink/github-pages?style=flat&label=Documentation)](https://yellow-dog-man.github.io/ResoniteLink/)
 
